@@ -14,7 +14,7 @@ La propuesta 1 incorpora el aporte del Consultorio Contable Javeriano. Las etiqu
 
 Las propuestas 3 y 4 se leen juntas. El proyecto de ley ordinaria de la propuesta 3 regula la dirección empresarial, la financiación de los centros y el reconocimiento de aprendizajes. Los centros podrán cobrar matrícula por sus propios programas y el Estado podrá subsidiarla total o parcialmente con recursos fiscales asignados al SENA. Las contribuciones empresariales al programa son voluntarias. La propuesta 4, del Laboratorio de Economía de la Educación, desarrolla el reconocimiento de aprendizajes entre instituciones para el conjunto de la educación posmedia.
 
-Los artículos 1 y 2 sugeridos para la ley del PND corresponden a Fábricas y a educación posmedia. El proyecto de ley ordinaria sobre los centros de formación tiene numeración propia. La [comparación con las Bases del 13 de noviembre](material_complementario/Comparacion_Bases_PND_2026-11-13.md) sigue el orden del informe.
+Los artículos propuestos para la ley del PND corresponden a Fábricas de Productividad (artículo 1), a los acuerdos de investigación aplicada y los doctorados industriales (artículo 2) y a la educación posmedia (artículo 3). El artículo 2 adapta el [artículo 3 de la versión del 17 de noviembre](https://github.com/oliverpardo1979/Informe-CJC-PND/blob/6a675b553f5f9bf1421777d040b4f76c9f29d589/Paper/sections/Propuestas.tex#L114-L126). El proyecto de ley ordinaria sobre los centros de formación tiene numeración propia. La [comparación con las Bases del 13 de noviembre](material_complementario/Comparacion_Bases_PND_2026-11-13.md) sigue el orden del informe.
 
 ## Textos conservados en comentarios
 

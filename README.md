@@ -12,7 +12,7 @@ Proyecto LaTeX para editar en Overleaf. La revisión del 18 de diciembre de 2026
 
 La propuesta 1 incorpora el aporte del Consultorio Contable Javeriano. Las etiquetas `prop:4` y `prop:otras1` también remiten a esa sección. La propuesta 2 conserva los subsidios al empleador para los doctorados industriales y la financiación durante el período de investigación acordado.
 
-La propuesta 3 crea un programa que el SENA ejecutará durante la vigencia del PND. Las empresas y los gremios tendrán la mayoría de los votos en la junta de cada centro y sus aportes serán voluntarios. El SENA podrá financiar los centros con parte de sus recursos fiscales y subsidiar total o parcialmente la matrícula de sus programas propios. El Gobierno reglamentará el programa en seis meses y el SENA abrirá las primeras convocatorias en doce meses. Ambos plazos se cuentan desde la promulgación de la ley. El DNP coordinará la evaluación independiente. La propuesta 4, del Laboratorio de Economía de la Educación, regula el reconocimiento de aprendizajes en la educación posmedia. Los centros aplicarán estas reglas desde la primera cohorte.
+La propuesta 3 crea un programa que el SENA ejecutará durante la vigencia del PND. Las empresas y los gremios tendrán la mayoría de los votos en la junta de cada centro y sus aportes serán voluntarios. El SENA podrá financiar los centros con parte de sus recursos fiscales y subsidiar total o parcialmente la matrícula de sus programas propios. El Gobierno reglamentará el programa en seis meses y el SENA abrirá las primeras convocatorias en doce meses. Ambos plazos se cuentan desde la promulgación de la ley. El DNP coordinará la evaluación independiente. La propuesta 4 recoge los aportes del Laboratorio de Economía de la Educación sobre el reconocimiento de aprendizajes en la educación posmedia. Los centros aplicarán estas reglas desde la primera cohorte.
 
 El informe propone cuatro artículos para la ley del PND. Su numeración coincide con la de las propuestas. El artículo 1 corresponde a Fábricas de Productividad, el 2 a los acuerdos de investigación aplicada y los doctorados industriales, el 3 a los centros de formación y el 4 a la educación posmedia. El artículo 2 adapta el [artículo 3 de la versión del 17 de noviembre](https://github.com/oliverpardo1979/Informe-CJC-PND/blob/6a675b553f5f9bf1421777d040b4f76c9f29d589/Paper/sections/Propuestas.tex#L114-L126). La [comparación con las Bases del 13 de noviembre](material_complementario/Comparacion_Bases_PND_2026-11-13.md) sigue el orden del informe.
 
@@ -44,12 +44,12 @@ La revisión de lectura del 27 de octubre adapta las explicaciones para un direc
 
 - `main.tex` reúne las partes del informe.
 - `Paper/configuracion.tex` contiene formato, título, autoría, fecha y etiqueta de edición.
-- `Paper/sections/Portada.tex` contiene la portada.
+- `Paper/sections/Portada.tex` identifica las propuestas como propias del CJC, reconoce los aportes del Consultorio Contable Javeriano y del Laboratorio de Economía de la Educación y atribuye a los autores la responsabilidad exclusiva por el contenido.
 - `Paper/sections/ResumenEjecutivo.tex` presenta las cuatro propuestas visibles en el mismo orden que el cuerpo.
-- `Paper/sections/Introduccion.tex` conserva comentados la nota introductoria y el cuadro de aportes. Las propuestas 1 y 4 identifican a sus autores en el cuerpo del informe.
+- `Paper/sections/Introduccion.tex` conserva comentados la nota introductoria y el cuadro de aportes. Las propuestas 1 y 4 reconocen esos aportes en el cuerpo del informe.
 - `Paper/sections/Propuestas.tex` contiene las propuestas 1 a 3 y sus artículos para la ley del PND. A continuación incluye `EducacionPosmedia.tex`.
-- `Paper/sections/EducacionPosmedia.tex` desarrolla la propuesta del Laboratorio de Economía de la Educación e incluye el artículo 4.
-- `Paper/sections/PropuestasOtrasIniciativas.tex` conserva las secciones comentadas y el cuadro de otras propuestas de la Facultad.
+- `Paper/sections/EducacionPosmedia.tex` desarrolla la cuarta propuesta con aportes del Laboratorio de Economía de la Educación e incluye el artículo 4.
+- `Paper/sections/PropuestasOtrasIniciativas.tex` conserva en comentarios las propuestas anteriores y la sección «Otras propuestas de la Facultad», incluido su cuadro.
 - `Paper/sections/Referencias.tex` contiene las fuentes citadas o mencionadas en el texto visible, incluidas las normas. La revisión del 17 de noviembre comentó otras 17 entradas sin uso, sin borrar su contenido ni sus enlaces. Las referencias de propuestas silenciadas que ya estaban comentadas permanecen así.
 - `Paper/sections/MaterialComplementario.tex` contiene una nota breve con enlaces a la matriz de Jorge Orozco y al cuadro de comparación con las Bases, sin título ni entrada en la tabla de contenido.
 - `Paper/sections/NotaIA.tex` contiene la nota de uso de IA, al final del informe.
@@ -93,4 +93,4 @@ La nota al final del informe identifica el uso de IA generativa en la búsqueda 
 
 ## Jerarquía de secciones
 
-Después del resumen ejecutivo y la tabla de contenido empieza la propuesta 1. Cada propuesta tiene cuatro subsecciones numeradas. Las referencias y la nota de uso de IA aparecen después del cuadro de otras propuestas. Los enlaces al material complementario se encuentran al final de las referencias.
+Después del resumen ejecutivo y la tabla de contenido empieza la propuesta 1. Cada propuesta tiene cuatro subsecciones numeradas. Las referencias y la nota de uso de IA aparecen después de la propuesta 4. Los enlaces al material complementario se encuentran al final de las referencias.

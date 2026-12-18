@@ -1,6 +1,6 @@
 # Informe del CJC sobre propuestas para el PND
 
-Proyecto LaTeX para editar en Overleaf. La revisión del 18 de diciembre de 2026 presenta cinco propuestas para el Plan Nacional de Desarrollo 2026–2030.
+Proyecto LaTeX para editar en Overleaf. La revisión del 18 de diciembre de 2026 presenta cuatro propuestas para el Plan Nacional de Desarrollo 2026–2030.
 
 | N.º | Propuesta | Etiqueta en LaTeX |
 |---|---|---|
@@ -8,13 +8,13 @@ Proyecto LaTeX para editar en Overleaf. La revisión del 18 de diciembre de 2026
 | 2 | Cofinanciar junto al sector privado iniciativas de investigación | `prop:2` |
 | 3 | Crear centros de formación técnica y tecnológica sin ánimo de lucro bajo dirección empresarial | `prop:12` |
 | 4 | Una educación posmedia que funcione como sistema | `prop:otras4` |
-| 5 | Abrir el mercado público de acciones a las SAS | `prop:11` |
+
 
 La propuesta 1 incorpora el aporte del Consultorio Contable Javeriano. Las etiquetas `prop:4` y `prop:otras1` también remiten a esa sección. La propuesta 2 conserva los subsidios al empleador para los doctorados industriales y la financiación durante el período de investigación acordado.
 
-Las propuestas 3 y 4 se leen juntas. El proyecto de ley ordinaria de la propuesta 3 regula la dirección empresarial, la financiación de los centros y el reconocimiento de aprendizajes. Los centros podrán cobrar matrícula por sus propios programas y el Estado podrá subsidiarla total o parcialmente con recursos fiscales asignados al SENA. Las contribuciones empresariales al programa son voluntarias. La propuesta 4, del Laboratorio de Economía de la Educación, desarrolla el reconocimiento de aprendizajes entre instituciones para el conjunto de la educación posmedia. La propuesta 5 incluye una reforma de la Ley 1258 de 2008 sobre la oferta pública de acciones.
+Las propuestas 3 y 4 se leen juntas. El proyecto de ley ordinaria de la propuesta 3 regula la dirección empresarial, la financiación de los centros y el reconocimiento de aprendizajes. Los centros podrán cobrar matrícula por sus propios programas y el Estado podrá subsidiarla total o parcialmente con recursos fiscales asignados al SENA. Las contribuciones empresariales al programa son voluntarias. La propuesta 4, del Laboratorio de Economía de la Educación, desarrolla el reconocimiento de aprendizajes entre instituciones para el conjunto de la educación posmedia.
 
-Los artículos 1 y 2 sugeridos para la ley del PND corresponden a Fábricas y a educación posmedia. Los dos proyectos de ley ordinaria, sobre centros de formación y SAS, tienen numeración propia. La [comparación con las Bases del 13 de noviembre](material_complementario/Comparacion_Bases_PND_2026-11-13.md) sigue el orden del informe.
+Los artículos 1 y 2 sugeridos para la ley del PND corresponden a Fábricas y a educación posmedia. El proyecto de ley ordinaria sobre los centros de formación tiene numeración propia. La [comparación con las Bases del 13 de noviembre](material_complementario/Comparacion_Bases_PND_2026-11-13.md) sigue el orden del informe.
 
 ## Textos conservados en comentarios
 
@@ -23,13 +23,14 @@ Se conservan las propuestas anteriores y sus enlaces. Buscar `INICIO PROPUESTA S
 | Texto | Etiqueta | Archivo de `Paper/sections/` |
 |---|---|---|
 | Evaluación de beneficios tributarios | `prop:gasto` | `Propuestas.tex` |
+| Acciones de las SAS en bolsa | `prop:11` | `Propuestas.tex` |
 | Historial financiero-productivo del productor rural | `prop:otras2` | `PropuestasOtrasIniciativas.tex` |
 | Financiación por etapas para Jóvenes Milagro | `prop:otras3` | `PropuestasOtrasIniciativas.tex` |
 | Bioeconomía y economía circular | `prop:otras5` | `PropuestasOtrasIniciativas.tex` |
 
-Para recuperar una propuesta, retirar el primer signo de comentario de cada línea del bloque, reactivar su entrada en el resumen y las referencias necesarias, y revisar el cuadro de la introducción, la numeración de artículos y el número de propuestas. Los pasajes de la anterior propuesta de financiación sobre acreditación y facturas se conservan en `Propuestas.tex`, bajo `INICIO COMPONENTES SILENCIADOS`. La propuesta salarial, la contratación pública y los demás bloques silenciados en revisiones anteriores siguen comentados.
+Para recuperar una propuesta, retirar el primer signo de comentario de cada línea del bloque, reactivar su entrada en el resumen y las referencias necesarias y revisar la numeración de artículos y el número de propuestas. Los pasajes de la anterior propuesta de financiación sobre acreditación y facturas se conservan en `Propuestas.tex`, bajo `INICIO COMPONENTES SILENCIADOS`. La propuesta salarial, la contratación pública y los demás bloques silenciados en revisiones anteriores siguen comentados.
 
-Una breve nota reemplaza la introducción. Cada propuesta distingue su aporte a las Bases de su justificación, que reúne el argumento colombiano y un cuadro de referentes internacionales. La referencia a Pardo y Orozco (2026), *Inteligencia Artificial y Empleo en Colombia*, se conserva comentada en la bibliografía porque no se cita en el texto visible. El informe sigue siendo la versión extensa. La versión para la facultad requiere seleccionar como máximo cinco propuestas y sintetizarlas en no más de tres páginas.
+Cada propuesta distingue su aporte a las Bases de su justificación, que reúne el argumento colombiano y un cuadro de referentes internacionales. La referencia a Pardo y Orozco (2026), *Inteligencia Artificial y Empleo en Colombia*, se conserva comentada en la bibliografía porque no se cita en el texto visible. El informe sigue siendo la versión extensa. La versión para la facultad requiere seleccionar como máximo cinco propuestas y sintetizarlas en no más de tres páginas.
 
 La revisión de lectura del 27 de octubre adapta las explicaciones para un director o subdirector del DNP con experiencia en política pública, sin conocimientos especializados de IA. Presenta los términos antes de utilizarlos y distingue los instrumentos que podrían confundirse. La revisión del 16 de noviembre también ajusta el articulado para corresponder a los mecanismos expuestos en cada propuesta.
 
@@ -44,9 +45,9 @@ La revisión de lectura del 27 de octubre adapta las explicaciones para un direc
 - `main.tex` reúne las partes del informe.
 - `Paper/configuracion.tex` contiene formato, título, autoría, fecha y etiqueta de edición.
 - `Paper/sections/Portada.tex` contiene la portada.
-- `Paper/sections/ResumenEjecutivo.tex` presenta las cinco propuestas visibles en el mismo orden que el cuerpo.
-- `Paper/sections/Introduccion.tex` identifica los dos aportes de otras iniciativas de la Facultad y su relación con las Bases.
-- `Paper/sections/Propuestas.tex` contiene las propuestas del CJC, los proyectos de ley ordinaria y la llamada a `EducacionPosmedia.tex` después de la sección sobre los centros.
+- `Paper/sections/ResumenEjecutivo.tex` presenta las cuatro propuestas visibles en el mismo orden que el cuerpo.
+- `Paper/sections/Introduccion.tex` conserva comentados la nota introductoria y el cuadro de aportes. Las propuestas 1 y 4 identifican a sus autores en el cuerpo del informe.
+- `Paper/sections/Propuestas.tex` contiene las propuestas del CJC, el proyecto de ley ordinaria sobre los centros y la llamada a `EducacionPosmedia.tex` después de la sección sobre los centros.
 - `Paper/sections/EducacionPosmedia.tex` desarrolla la propuesta del Laboratorio de Economía de la Educación.
 - `Paper/sections/PropuestasOtrasIniciativas.tex` conserva las secciones comentadas y el cuadro de otras propuestas de la Facultad.
 - `Paper/sections/Referencias.tex` contiene las fuentes citadas o mencionadas en el texto visible, incluidas las normas. La revisión del 17 de noviembre comentó otras 17 entradas sin uso, sin borrar su contenido ni sus enlaces. Las referencias de propuestas silenciadas que ya estaban comentadas permanecen así.
@@ -64,7 +65,7 @@ La matriz también está enlazada desde el informe, después del cuerpo de las p
 
 ## Dónde editar títulos, subtítulos y artículos
 
-- Resumen ejecutivo e introducción, en `Paper/sections/ResumenEjecutivo.tex` y `Paper/sections/Introduccion.tex`, respectivamente.
+- El resumen se edita en `Paper/sections/ResumenEjecutivo.tex`. La introducción se conserva en comentarios en `Paper/sections/Introduccion.tex`.
 - Título y subtítulo de portada, en `Paper/configuracion.tex`, comandos `reporttitle` y `reportsubtitle`.
 - Títulos de las propuestas en `Paper/sections/Propuestas.tex` y `Paper/sections/EducacionPosmedia.tex`, con `\section{...}`.
 - Las cuatro subsecciones se editan con `\subsection{...}`. Los cuadros de referentes se encuentran en entornos `longtable`. Los artículos están en recuadros `mdframed`.
@@ -88,8 +89,8 @@ La [verificación de referentes internacionales](material_complementario/Verific
 
 ## Uso de inteligencia artificial
 
-La nota al final del informe identifica el uso de IA generativa en la búsqueda de antecedentes y la redacción. La autoría asume la responsabilidad por el contenido.
+La nota al final del informe identifica el uso de IA generativa en la búsqueda de antecedentes y la redacción. Los autores asumen la responsabilidad por el contenido.
 
 ## Jerarquía de secciones
 
-El resumen ejecutivo precede a la tabla de contenido y a una breve nota de contexto. Cada propuesta tiene cuatro subsecciones numeradas. Las referencias y la nota de uso de IA aparecen después del cuadro de otras propuestas. Los enlaces al material complementario se encuentran al final de las referencias.
+Después del resumen ejecutivo y la tabla de contenido empieza la propuesta 1. Cada propuesta tiene cuatro subsecciones numeradas. Las referencias y la nota de uso de IA aparecen después del cuadro de otras propuestas. Los enlaces al material complementario se encuentran al final de las referencias.

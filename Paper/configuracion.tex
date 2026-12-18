@@ -26,7 +26,7 @@
 \titlespacing{\subsubsection}{0pt}{12pt}{6pt}
 \setcounter{secnumdepth}{2}
 \setcounter{tocdepth}{2}
-\hypersetup{colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black,
+\hypersetup{hypertexnames=false,colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black,
   pdftitle={Propuestas para el Plan Nacional de Desarrollo},pdfauthor={Oliver Pardo y Jorge Orozco}}
 \graphicspath{{Paper/figures/}}
 \newcommand{\reportseries}{Informes sobre la Productividad en Colombia}
@@ -37,7 +37,7 @@
 \newcommand{\reportsubtitle}{}
 \newcommand{\reportauthor}{Oliver Pardo y Jorge Orozco}
 \newcommand{\reportaffiliation}{Centro Javeriano de Competitividad\\Pontificia Universidad Javeriana}
-\newcommand{\reportdate}{16 de noviembre de 2026}
+\newcommand{\reportdate}{18 de diciembre de 2026}
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{\footnotesize Centro Javeriano de Competitividad}
@@ -54,5 +54,5 @@
   \setlength{\emergencystretch}{3em}\sloppy
 }{\par\endgroup}
 \newcommand{\aparef}[2]{%
-  \par\noindent\hangindent=0.5in\hangafter=1\phantomsection\label{#1}#2\par
+  \par\noindent\hangindent=0.5in\hangafter=1\interlinepenalty=10000\phantomsection\label{#1}#2\par
 }

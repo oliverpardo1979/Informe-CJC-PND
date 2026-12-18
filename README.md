@@ -1,16 +1,33 @@
 # Informe del CJC sobre propuestas para el PND
 
-Proyecto LaTeX para editar en Overleaf. La versión extensa conserva cuatro propuestas visibles. La propuesta salarial, que reúne el salario de entrada juvenil y la regla de ajuste anual, se conserva comentada, incluidos sus instrumentos, referentes y articulados. La revisión del 15 de noviembre fusionó las anteriores 1 y 3 y agregó la regla subsidiaria del salario mínimo. La del 17 de noviembre organiza cada propuesta en cuatro subsecciones: Propuesta, Aporte a las Bases del PND, Justificación y referentes internacionales e Implementación. La primera explica el mecanismo. Implementación reúne responsables, financiación, plazos, evaluación y cambios normativos. La propuesta de eficiencia del Estado se conserva comentada, incluido su articulado. La primera propuesta articula Fábricas de Productividad y Sostenibilidad con convocatorias para desarrollar soluciones de IA a problemas comunes. Fábricas acompaña la adopción de herramientas disponibles, sus diagnósticos orientan las convocatorias y después ayuda a otras empresas a implementar las soluciones probadas. Las reglas de operación, las convocatorias y los contratos desarrollan esa articulación y conservan la libertad de elección de proveedor.
+Proyecto LaTeX para editar en Overleaf. La revisión del 18 de diciembre de 2026 presenta cinco propuestas para el Plan Nacional de Desarrollo 2026–2030.
 
-Orden actual: (1) adopción y desarrollo tecnológico, (2) alianzas de I+D+i y doctorados industriales, (3) centros de formación de participación mixta, (4) capital y competencia financiera. La propuesta de contratación pública queda silenciada desde el 18 de noviembre, junto con la anterior sexta propuesta sobre salario mínimo.
+| N.º | Propuesta | Etiqueta en LaTeX |
+|---|---|---|
+| 1 | Gestión financiera e inteligencia artificial para las mipymes en Fábricas de Productividad | `prop:1` |
+| 2 | Cofinanciar junto al sector privado iniciativas de investigación | `prop:2` |
+| 3 | Crear centros de formación técnica y tecnológica sin ánimo de lucro bajo dirección empresarial | `prop:12` |
+| 4 | Una educación posmedia que funcione como sistema | `prop:otras4` |
+| 5 | Abrir el mercado público de acciones a las SAS | `prop:11` |
 
-La revisión del 18 de noviembre incorpora los acuerdos de la versión breve en Google Docs. Alinea los títulos y el resumen con las cuatro propuestas. La segunda exige la participación de empresas, universidades y entidades públicas y cofinancia doctorados industriales mediante un subsidio al empleador, sin deuda educativa para el doctorando y con financiación comprometida para el período acordado. La tercera precisa las decisiones del órgano de dirección y las dos rutas de reasignación de recursos del SENA, conserva los seis años, la cofinanciación empresarial y la continuidad estudiantil, e incorpora las regalías como complemento para proyectos de inversión, también en el artículo 6. La cuarta distingue capital y acceso a datos, precisa la acreditación común y retira la referencia genérica a capital y garantías de los receptores. Se conservan los textos silenciados y los enlaces anteriores.
+La propuesta 1 incorpora el aporte del Consultorio Contable Javeriano. Las etiquetas `prop:4` y `prop:otras1` también remiten a esa sección. La propuesta 2 conserva los subsidios al empleador para los doctorados industriales y la financiación durante el período de investigación acordado.
 
-La [comparación con las Bases del 13 de noviembre](material_complementario/Comparacion_Bases_PND_2026-11-13.md) distingue los compromisos existentes, las decisiones que añade el CJC y su vía de ejecución. La convergencia temática no excluye una propuesta si aporta una decisión sustantiva de financiación, gestión o regulación. Esta versión conserva cuatro propuestas, sin un orden de impactos estimados.
+Las propuestas 3 y 4 se leen juntas. El proyecto de ley ordinaria de la propuesta 3 regula la dirección empresarial, la financiación de cupos gratuitos con parte de los recursos fiscales del SENA y el reconocimiento de aprendizajes. Las contribuciones empresariales al programa son voluntarias. La propuesta 4, del Laboratorio de Economía de la Educación, desarrolla el reconocimiento de aprendizajes entre instituciones para el conjunto de la educación posmedia. La propuesta 5 incluye una reforma de la Ley 1258 de 2008 sobre la oferta pública de acciones.
 
-La revisión del 17 de noviembre sustituyó los siete artículos operativos propuestos para el PND por instrumentos de ejecución. Sus responsables, condiciones, plazos, controles y evaluaciones se conservan como compromisos para las Bases, presupuestos, planes de acción, reglamentos, convocatorias y contratos. Los artículos se reservan para las reformas legales. El anterior artículo 8 sobre primer empleo juvenil se conserva comentado con la propuesta salarial. La propuesta de centros mixtos incluye, dentro del mismo documento, nueve artículos de una ley ordinaria complementaria. Modifican la Ley 30 (artículo 23, nuevo artículo 23A y concordancias de los artículos 57, 58 y 61), añaden una línea de financiación al artículo 32 de la Ley 119 y modifican el numeral 2 del artículo 243 del Estatuto Tributario mediante una distribución anual costeada y un nuevo parágrafo 6. Mantienen las rutas SENA y Nación–MinTrabajo y ajustan la garantía presupuestal conjunta para evitar una reposición duplicada. La reforma de SAS se redacta en un proyecto de ley ordinaria separado, con numeración propia y sus condiciones jurídicas. Los proyectos sobre piso salarial juvenil y regla anual del mínimo se conservan comentados. La implementación utiliza las estrategias y sistemas contemplados en las Bases. No se presume que su inclusión en ellas elimine los requisitos de unidad de materia, competencia o impacto fiscal.
+Los artículos 1 y 2 sugeridos para la ley del PND corresponden a Fábricas y a educación posmedia. Los dos proyectos de ley ordinaria, sobre centros de formación y SAS, tienen numeración propia. La [comparación con las Bases del 13 de noviembre](material_complementario/Comparacion_Bases_PND_2026-11-13.md) sigue el orden del informe.
 
-Las propuestas originales 3, 5, 6, 7, 8, 9, 10 y 14, y la propuesta salarial fusionada 13+15, con todo su texto, enlaces y articulado, están comentadas línea por línea y no aparecen en el PDF. Buscar `INICIO PROPUESTA SILENCIADA` en `Paper/sections/Propuestas.tex`. Sus entradas del resumen y la introducción también están comentadas. Para recuperarlas, quitar el primer `% ` dentro del bloque correspondiente y revisar la numeración de artículos. Se conservan comentadas tanto la versión anterior de la propuesta 10 como su reformulación de eficiencia del Estado. Las etiquetas internas conservan sus identificadores originales. Las propuestas activas usan, en el orden del informe, `prop:1`, `prop:2`, `prop:12` y `prop:11`. La etiqueta `prop:4` es un alias de `prop:1` en la propuesta tecnológica. Las etiquetas `prop:13` y `prop:15` se conservan comentadas en la propuesta salarial fusionada. El PDF numera las propuestas como secciones 1 a 4. Cada una contiene cuatro subsecciones numeradas, de Propuesta a Implementación.
+## Textos conservados en comentarios
+
+Se conservan las propuestas anteriores y sus enlaces. Buscar `INICIO PROPUESTA SILENCIADA` y la etiqueta correspondiente. Los números de las versiones anteriores no siempre coinciden con la numeración actual del PDF.
+
+| Texto | Etiqueta | Archivo de `Paper/sections/` |
+|---|---|---|
+| Evaluación de beneficios tributarios | `prop:gasto` | `Propuestas.tex` |
+| Historial financiero-productivo del productor rural | `prop:otras2` | `PropuestasOtrasIniciativas.tex` |
+| Financiación por etapas para Jóvenes Milagro | `prop:otras3` | `PropuestasOtrasIniciativas.tex` |
+| Bioeconomía y economía circular | `prop:otras5` | `PropuestasOtrasIniciativas.tex` |
+
+Para recuperar una propuesta, retirar el primer signo de comentario de cada línea del bloque, reactivar su entrada en el resumen y las referencias necesarias, y revisar el cuadro de la introducción, la numeración de artículos y el número de propuestas. Los pasajes de la anterior propuesta de financiación sobre acreditación y facturas se conservan en `Propuestas.tex`, bajo `INICIO COMPONENTES SILENCIADOS`. La propuesta salarial, la contratación pública y los demás bloques silenciados en revisiones anteriores siguen comentados.
 
 Una breve nota reemplaza la introducción. Cada propuesta distingue su aporte a las Bases de su justificación, que reúne el argumento colombiano y un cuadro de referentes internacionales. La referencia a Pardo y Orozco (2026), *Inteligencia Artificial y Empleo en Colombia*, se conserva comentada en la bibliografía porque no se cita en el texto visible. El informe sigue siendo la versión extensa. La versión para la facultad requiere seleccionar como máximo cinco propuestas y sintetizarlas en no más de tres páginas.
 
@@ -27,15 +44,17 @@ La revisión de lectura del 27 de octubre adapta las explicaciones para un direc
 - `main.tex` reúne las partes del informe.
 - `Paper/configuracion.tex` contiene formato, título, autoría, fecha y etiqueta de edición.
 - `Paper/sections/Portada.tex` contiene la portada.
-- `Paper/sections/ResumenEjecutivo.tex` presenta las cuatro propuestas visibles en negrilla, con una breve explicación por propuesta.
-- `Paper/sections/Introduccion.tex` contiene la breve nota inicial. La introducción anterior se conserva comentada.
-- `Paper/sections/Propuestas.tex` contiene las cuatro propuestas como secciones, cada una con cuatro subsecciones. Conserva los dos proyectos de ley complementarios íntegros y los textos silenciados al final. Los recortes por repetición también se conservan comentados.
+- `Paper/sections/ResumenEjecutivo.tex` presenta las cinco propuestas visibles en el mismo orden que el cuerpo.
+- `Paper/sections/Introduccion.tex` identifica los dos aportes de otras iniciativas de la Facultad y su relación con las Bases.
+- `Paper/sections/Propuestas.tex` contiene las propuestas del CJC, los proyectos de ley ordinaria y la llamada a `EducacionPosmedia.tex` después de la sección sobre los centros.
+- `Paper/sections/EducacionPosmedia.tex` desarrolla la propuesta del Laboratorio de Economía de la Educación.
+- `Paper/sections/PropuestasOtrasIniciativas.tex` conserva las secciones comentadas y el cuadro de otras propuestas de la Facultad.
 - `Paper/sections/Referencias.tex` contiene las fuentes citadas o mencionadas en el texto visible, incluidas las normas. La revisión del 17 de noviembre comentó otras 17 entradas sin uso, sin borrar su contenido ni sus enlaces. Las referencias de propuestas silenciadas que ya estaban comentadas permanecen así.
 - `Paper/sections/MaterialComplementario.tex` contiene una nota breve con enlaces a la matriz de Jorge Orozco y al cuadro de comparación con las Bases, sin título ni entrada en la tabla de contenido.
 - `Paper/sections/NotaIA.tex` contiene la nota de uso de IA, al final del informe.
 - `Paper/figures/logo_cjc_palatino_horizontal.png` es el logo utilizado por los informes anteriores.
 
-La etiqueta «Propuestas para el PND» puede reemplazarse por un número de informe cuando se asigne. La fecha es fija y se modifica en `Paper/configuracion.tex`.
+La fecha de la portada se modifica en `Paper/configuracion.tex`.
 
 ## Material complementario
 
@@ -47,8 +66,8 @@ La matriz también está enlazada desde el informe, después del cuerpo de las p
 
 - Resumen ejecutivo e introducción, en `Paper/sections/ResumenEjecutivo.tex` y `Paper/sections/Introduccion.tex`, respectivamente.
 - Título y subtítulo de portada, en `Paper/configuracion.tex`, comandos `reporttitle` y `reportsubtitle`.
-- Títulos de propuestas, en `Paper/sections/Propuestas.tex`, comandos `\section{...}`.
-- Las cuatro subsecciones se editan en los comandos `\subsection{...}` de ese mismo archivo. Cada justificación presenta el argumento colombiano y un cuadro de referentes internacionales con nombre, descripción y enlaces, editable dentro de `\begin{longtable}` y `\end{longtable}`. Las divisiones internas breves usan `\textbf{...}`. Los proyectos de artículos permanecen en recuadros dentro de las propuestas sobre centros mixtos y SAS. Buscar «Proyecto de ley ordinaria» o «Implementación». Las otras propuestas contienen medidas de ejecución administrativa, no artículos del PND.
+- Títulos de las propuestas en `Paper/sections/Propuestas.tex` y `Paper/sections/EducacionPosmedia.tex`, con `\section{...}`.
+- Las cuatro subsecciones se editan con `\subsection{...}`. Los cuadros de referentes se encuentran en entornos `longtable`. Los artículos están en recuadros `mdframed`.
 - Los artículos de la reforma pensional se conservan completos, comentados dentro de la propuesta original 8.
 
 ## Desarrollo jurídico de la versión original de diez propuestas
@@ -61,7 +80,7 @@ La inclusión de los artículos en la ley del PND requiere conexión directa e i
 
 ## Formato de referencia
 
-Se reutilizaron el logo, la serie, la portada, el recuadro del resumen y los encabezados de los proyectos [Informe Actividades](https://github.com/oliverpardo1979/Informe_Actividades), [Informes departamentales](https://github.com/oliverpardo1979/Informes-departamentales), [Informe Tamaño](https://github.com/oliverpardo1979/Informe_Tamano) e [Informe Educación](https://github.com/oliverpardo1979/Informe_Educacion). El cuerpo conserva el texto de las diez propuestas extensas preparadas por Oliver Pardo.
+Se reutilizaron el logo, la serie, la portada, el recuadro del resumen y los encabezados de los proyectos [Informe Actividades](https://github.com/oliverpardo1979/Informe_Actividades), [Informes departamentales](https://github.com/oliverpardo1979/Informes-departamentales), [Informe Tamaño](https://github.com/oliverpardo1979/Informe_Tamano) e [Informe Educación](https://github.com/oliverpardo1979/Informe_Educacion). Los textos de propuestas silenciadas se conservan en los archivos fuente.
 
 ## Verificación de referentes internacionales
 
@@ -73,12 +92,4 @@ La nota al final del informe identifica el uso de IA generativa en la búsqueda 
 
 ## Jerarquía de secciones
 
-Después del resumen ejecutivo aparece una tabla de contenido con enlaces y números de página, seguida de una breve nota de contexto. La tabla incluye las cuatro propuestas, sus subsecciones y los apartados finales. Las cuatro propuestas son secciones numeradas del 1 al 4. Cada una contiene cuatro subsecciones numeradas: Propuesta, Aporte a las Bases del PND, Justificación y referentes internacionales e Implementación. Las divisiones internas se presentan en negrilla, sin otro nivel de secciones. Implementación reúne responsables, financiación y evaluación, y distingue compromisos para las Bases y el plan de inversiones, medidas administrativas y proyectos de ley complementarios. Las referencias conservan un título sin numerar. El apartado de condiciones comunes de ejecución se retiró por repetir las propuestas y el articulado. Sus fuentes jurídicas permanecen en el archivo de referencias, comentadas cuando ya no se citan ni se mencionan en el texto visible. Después de las referencias aparece una nota breve con enlaces a los materiales de consulta, sin sección independiente ni entrada en el índice. La nota de uso de IA permanece al final.
-
-## Propuestas de otras iniciativas de la Javeriana (18 de diciembre de 2026)
-
-El informe presenta nueve propuestas. Las cuatro del CJC conservan sin cambios el texto de la versión del 18 de noviembre. Las secciones 5 a 9, en `Paper/sections/PropuestasOtrasIniciativas.tex`, reúnen las propuestas de otras iniciativas de impacto social de la Facultad de Ciencias Económicas y Administrativas (Consultorio Contable Javeriano, Observatorio Financiero Rural, Laboratorio de Economía de la Educación y Laboratorio de Sostenibilidad Empresarial) que encajan con las Bases. Cada propuesta es independiente de las del CJC. Cada una incluye texto sugerido para las Bases y un artículo programático para la ley del PND. Una tabla final enumera otras propuestas de esas iniciativas que no se desarrollan. La introducción relaciona cada propuesta con la estrategia de las Bases y la propuesta del CJC que complementa. Pendiente: decidir qué propuestas se conservan. Para retirar una, comentar su sección y su entrada en el resumen y en la tabla de la introducción.
-
-## Ajustes del 18 de diciembre de 2026 a las propuestas del CJC
-
-Se modificaron y renombraron dos propuestas del CJC; las propuestas 2 y 3 conservan su texto. La 1 pasa a llamarse «Llevar la inteligencia artificial a las mipymes con soluciones compartidas y resultados medidos» (tres componentes: acompañamiento, retos compartidos con catálogo público y evaluación). La 4 pasa a llamarse «Más financiadores para las empresas: sus datos y facturas como respaldo y acceso de las SAS a la bolsa» (acreditación única, facturas electrónicas y SAS). La propuesta 1 asigna los cupos de Fábricas por sorteo o por fases cuando la demanda los supere, para medir su efecto, y usa facturación electrónica y cotizaciones como fuente de la evaluación. La propuesta 4 extiende la acreditación de finanzas abiertas a la consulta autorizada de facturas electrónicas registradas ante la DIAN, con el referente de India (GSTN en el sistema de agregadores de cuentas). Se agrega la propuesta 5 del CJC, que evalúa los beneficios tributarios a las empresas según su efecto en la productividad y limita la vigencia de los nuevos beneficios. Las propuestas de otras iniciativas pasan a ser las 6 a 10.
+El resumen ejecutivo precede a la tabla de contenido y a una breve nota de contexto. Cada propuesta tiene cuatro subsecciones numeradas. Las referencias y la nota de uso de IA aparecen después del cuadro de otras propuestas. Los enlaces al material complementario se encuentran al final de las referencias.

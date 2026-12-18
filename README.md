@@ -1,6 +1,6 @@
 # Informe del CJC sobre propuestas para el PND
 
-Proyecto LaTeX para editar en Overleaf. La revisión del 18 de diciembre de 2026 presenta cuatro propuestas para el Plan Nacional de Desarrollo 2026–2030.
+Proyecto LaTeX para editar en Overleaf. El Informe 07 de la serie *Informes sobre la Productividad en Colombia*, de enero de 2027, presenta cuatro propuestas para el Plan Nacional de Desarrollo 2026–2030.
 
 | N.º | Propuesta | Etiqueta en LaTeX |
 |---|---|---|
@@ -45,7 +45,7 @@ La revisión de lectura del 27 de octubre adapta las explicaciones para un direc
 ## Archivos
 
 - `main.tex` reúne las partes del informe.
-- `Paper/configuracion.tex` contiene formato, título, autoría, fecha y etiqueta de edición.
+- `Paper/configuracion.tex` contiene el formato, el título, la autoría, la fecha y el número del informe.
 - `Paper/sections/Portada.tex` identifica las propuestas como propias del CJC, reconoce los aportes del Consultorio Contable Javeriano y del Laboratorio de Economía de la Educación y atribuye a los autores la responsabilidad exclusiva por el contenido.
 - `Paper/sections/ResumenEjecutivo.tex` presenta las cuatro propuestas visibles en el mismo orden que el cuerpo.
 - `Paper/sections/Introduccion.tex` conserva comentados la nota introductoria y el cuadro de aportes. Las propuestas 1 y 4 reconocen esos aportes en el cuerpo del informe.
@@ -55,7 +55,7 @@ La revisión de lectura del 27 de octubre adapta las explicaciones para un direc
 - `Paper/sections/Referencias.tex` contiene las fuentes citadas o mencionadas en el texto visible, incluidas las normas. La revisión del 17 de noviembre comentó otras 17 entradas sin uso, sin borrar su contenido ni sus enlaces. Las referencias de propuestas silenciadas que ya estaban comentadas permanecen así.
 - `Paper/sections/MaterialComplementario.tex` contiene una nota breve con enlaces a la matriz de Jorge Orozco y al cuadro de comparación con las Bases, sin título ni entrada en la tabla de contenido.
 - `Paper/sections/NotaIA.tex` contiene la nota de uso de IA, al final del informe.
-- `Paper/figures/logo_cjc_palatino_horizontal.png` es el logo utilizado por los informes anteriores.
+La fecha de la portada y el número que se muestra en la portada y los encabezados se modifican en `Paper/configuracion.tex`, con `\reportdate` y `\reportnumber`.
 
 La fecha de la portada se modifica en `Paper/configuracion.tex`.
 
